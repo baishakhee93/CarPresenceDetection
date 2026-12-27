@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.14)
+project(carvision_camera LANGUAGES CXX)
+add_library(carvision_camera SHARED uvc_mf_backend.cpp kmp_device_list.cpp ../src/common/uvc_requests.cpp)
+target_compile_features(carvision_camera PRIVATE cxx_std_17)
+target_compile_definitions(carvision_camera PRIVATE NOMINMAX)
+target_link_libraries(carvision_camera PRIVATE mf mfplat mfreadwrite mfuuid ole32 oleaut32 strmiids user32 windowscodecs)

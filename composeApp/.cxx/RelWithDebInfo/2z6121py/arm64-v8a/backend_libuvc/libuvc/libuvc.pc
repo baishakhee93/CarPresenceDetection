@@ -1,0 +1,11 @@
+libdir=C:/Program Files (x86)/flutter_ffi_uvc_library/lib
+includedir=C:/Program Files (x86)/flutter_ffi_uvc_library/include
+
+Name: libuvc
+Description: A cross-platform library for USB video devices
+URL: https://github.com/libuvc/libuvc
+Version: 0.0.8
+Libs: -L${libdir} -luvc
+Libs.private: -lusb-1.0 -ljpeg
+Cflags: -I${includedir}
+Requires: libusb-1.0

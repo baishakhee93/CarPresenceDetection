@@ -1,0 +1,4 @@
+D:\Baishakhee\Car_Presence_Detection_KMP_Vehicle_Labels\CarPresenceKMP\native\uvc\src\backend_libuvc\libuvc\cmake\FindJpegPkg.cmake
+D:\Baishakhee\Car_Presence_Detection_KMP_Vehicle_Labels\CarPresenceKMP\native\uvc\src\backend_libuvc\libuvc\cmake\FindLibUSB.cmake
+D:\Baishakhee\Car_Presence_Detection_KMP_Vehicle_Labels\CarPresenceKMP\native\uvc\src\backend_libuvc\libuvc\CMakeLists.txt
+D:\Baishakhee\Car_Presence_Detection_KMP_Vehicle_Labels\CarPresenceKMP\native\uvc\src\CMakeLists.txt

@@ -1,0 +1,104 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "backend_libuvc/libuvc",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-backend_libuvc.libuvc-RelWithDebInfo-bb7d2310224578676d3b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "backend_libuvc/libuvc",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "flutter_ffi_uvc_library",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "libuvc",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "flutter_ffi_uvc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-flutter_ffi_uvc-RelWithDebInfo-ad8aa97af525598c2ead.json",
+					"name" : "flutter_ffi_uvc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uvc_static::@8be2f31642dedefb3574",
+					"jsonFile" : "target-uvc_static-RelWithDebInfo-787a05b23b20b0424b41.json",
+					"name" : "uvc_static",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a",
+		"source" : "D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/native/uvc/src"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

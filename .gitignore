@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+native/uvc/build-win/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

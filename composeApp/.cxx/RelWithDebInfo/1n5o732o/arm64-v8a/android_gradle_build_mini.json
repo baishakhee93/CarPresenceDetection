@@ -1,0 +1,38 @@
+{
+  "buildFiles": [
+    "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\native\\uvc\\src\\backend_libuvc\\libuvc\\cmake\\FindJpegPkg.cmake",
+    "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\native\\uvc\\src\\backend_libuvc\\libuvc\\cmake\\FindLibUSB.cmake",
+    "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\native\\uvc\\src\\backend_libuvc\\libuvc\\CMakeLists.txt",
+    "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\native\\uvc\\src\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\AndroidSDK\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\composeApp\\.cxx\\RelWithDebInfo\\1n5o732o\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\AndroidSDK\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\composeApp\\.cxx\\RelWithDebInfo\\1n5o732o\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "uvc_static::@8be2f31642dedefb3574": {
+      "artifactName": "uvc_static",
+      "abi": "arm64-v8a",
+      "output": "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\composeApp\\.cxx\\RelWithDebInfo\\1n5o732o\\arm64-v8a\\backend_libuvc\\libuvc\\libuvc.a",
+      "runtimeFiles": []
+    },
+    "flutter_ffi_uvc::@6890427a1f51a3e7e1df": {
+      "artifactName": "flutter_ffi_uvc",
+      "abi": "arm64-v8a",
+      "output": "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\composeApp\\build\\intermediates\\cxx\\RelWithDebInfo\\1n5o732o\\obj\\arm64-v8a\\libflutter_ffi_uvc.so",
+      "runtimeFiles": [
+        "D:\\Baishakhee\\Car_Presence_Detection_KMP_Vehicle_Labels\\CarPresenceKMP\\native\\uvc\\src\\backend_libuvc\\third_party\\libusb-android\\arm64-v8a\\libusb1.0.so"
+      ]
+    }
+  }
+}

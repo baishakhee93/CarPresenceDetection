@@ -1,0 +1,14 @@
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/flutter_ffi_uvc.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/list_install_components.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/install.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/install/local.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/CMakeFiles/install/strip.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/uvc_static.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/edit_cache.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/rebuild_cache.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/list_install_components.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/install.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/install/local.dir
+D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/.cxx/RelWithDebInfo/1n5o732o/arm64-v8a/backend_libuvc/libuvc/CMakeFiles/install/strip.dir

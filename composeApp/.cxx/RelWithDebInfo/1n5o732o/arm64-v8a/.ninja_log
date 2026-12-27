@@ -1,0 +1,14 @@
+# ninja log v5
+289	1565	8196442217993122	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/misc.c.o	68ae836db474f9a8
+123	1915	8196442221377437	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/ctrl.c.o	74a255370750d554
+265	2066	8196442222538578	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/init.c.o	ff6697c8182864a8
+195	2284	8196442224563085	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/diag.c.o	f0d2386648f91948
+220	4794	8196442249846070	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/frame.c.o	28a635b2c8bf24b1
+1569	5124	8196442252963991	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/frame-mjpeg.c.o	e0abdfa6868e6b27
+86	5213	8196442254129577	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/ctrl-gen.c.o	c05b4ebd921b0f0
+316	5887	8196442259743749	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/stream.c.o	3d118cadd65cedb0
+148	6196	8196442263289857	backend_libuvc/libuvc/CMakeFiles/uvc_static.dir/src/device.c.o	da2600e25a27cd79
+6199	7507	8196442275917258	backend_libuvc/libuvc/libuvc.a	d5db77cde88e5977
+3	12575	8196442327317786	CMakeFiles/flutter_ffi_uvc.dir/backend_libuvc/flutter_ffi_uvc.c.o	e08219ad2b1016e4
+61	30892	8196442511624107	CMakeFiles/flutter_ffi_uvc.dir/common/uvc_requests.cpp.o	b6f9dd3507a4ad8f
+30897	31071	8196442513458938	D:/Baishakhee/Car_Presence_Detection_KMP_Vehicle_Labels/CarPresenceKMP/composeApp/build/intermediates/cxx/RelWithDebInfo/1n5o732o/obj/arm64-v8a/libflutter_ffi_uvc.so	a1f401aa96687e2c
